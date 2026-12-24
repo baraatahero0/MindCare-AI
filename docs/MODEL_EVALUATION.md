@@ -61,6 +61,9 @@ Performance was lower for Depression and Crisis, where overlapping language patt
 
 ## 6. Error Analysis
 
+### Confusion Matrix
+
+![BERT-BiLSTM Confusion Matrix](../training/confusion_matrix_bert_lstm_masked_mean.png)
 The confusion matrix revealed meaningful classification errors between Depression and Crisis.
 
 In particular, 47 crisis samples were classified as depression, while 30 depression samples were classified as crisis.

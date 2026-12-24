@@ -3,6 +3,17 @@
 
 MindCare is a full-stack AI application developed as a Final Year Project at Multimedia University (MMU), Malaysia. It combines natural language processing, deep learning, retrieval-augmented generation (RAG), and a safety-focused response system to support student mental wellness.
 
+## Technical Documentation
+
+Explore the design, implementation, evaluation, and testing of MindCare.
+
+| Document | Description |
+|---|---|
+| [System Architecture](docs/ARCHITECTURE.md) | Full-stack architecture, BERT-BiLSTM, FastAPI, React, RAG, and database integration. |
+| [Model Evaluation](docs/MODEL_EVALUATION.md) | Model performance, BERT baseline comparison, classification metrics, and error analysis. |
+| [Safety Design](docs/SAFETY_DESIGN.md) | Crisis detection, deterministic safety routing, and limitations. |
+| [Testing & Validation](docs/TESTING.md) | Functional testing, chatbot routing, authentication, and privacy checks. |
+
 ## Key Features
 
 - **Emotion Classification:** Hybrid BERT-BiLSTM model classifying text into five categories: normal, academic stress, anxiety, depression, and crisis.
