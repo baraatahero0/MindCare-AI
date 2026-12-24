@@ -1,0 +1,48 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# React / Node.js
+node_modules/
+dist/
+
+# Databases and user information
+*.db
+*.sqlite
+*.sqlite3
+
+# Training datasets
+*.csv
+*.jsonl
+
+# Trained model weights
+*.pt
+*.pth
+*.safetensors
+
+# Temporary files
+*.log
+.DS_Store
+
+# Raw training datasets
+training/Datasets/
+
+# Generated model artifacts
+training/models/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Local Jupyter configuration
+.ipython/
+
+training/notebook_backup/
