@@ -1,0 +1,7 @@
+{
+    "normal": 0,
+    "academic_stress": 1,
+    "anxiety": 2,
+    "depression": 3,
+    "crisis": 4
+}
